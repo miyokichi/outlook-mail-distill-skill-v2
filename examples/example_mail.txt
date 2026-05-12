@@ -1,0 +1,8 @@
+From: engineer@example.com
+To: team@example.com
+Date: 2026-04-01
+Subject: Re: Weekly defect report review
+
+For weekly defect report requests, please first check whether the lot list is fixed.
+If the lot list is still changing, do not finalize the report. Send a draft summary and note that the denominator may change.
+Escalate to the reliability owner if the same failure signature appears across multiple wafers.

@@ -1,0 +1,14 @@
+{
+  "subject_contains": ["GDR", "不良解析", "DRC"],
+  "subject_regex": [],
+  "from_contains": ["example.com"],
+  "to_contains": [],
+  "cc_contains": [],
+  "body_contains": [],
+  "after": "2025-01-01",
+  "before": "2026-12-31",
+  "max_records": 500,
+  "include_attachments": false,
+  "save_attachments": false,
+  "attachment_dir": "output/attachments"
+}

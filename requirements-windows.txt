@@ -1,0 +1,7 @@
+# Required only for Outlook application direct extraction on Windows.
+pywin32>=306
+
+# Optional. PST/OST direct parsing depends on your environment and may require native libpff.
+# Install one of these only if approved in your environment:
+# libpff-python
+# pypff
